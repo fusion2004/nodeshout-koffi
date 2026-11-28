@@ -12,7 +12,7 @@ Tracks libshout 2.4.x. Upstream API reference: https://gitlab.xiph.org/xiph/icec
 
 ## Requirements
 
-- **Node.js >= 22** — supports active LTS (24) and maintenance LTS (22).
+- **Node.js >= 24** — supports active LTS (26) and maintenance LTS (24).
 - **libshout** installed at the system level.
 
 Install libshout:
