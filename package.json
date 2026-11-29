@@ -52,7 +52,7 @@
     "koffi": "^3.3.8"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tsx": "^4.23.15",
