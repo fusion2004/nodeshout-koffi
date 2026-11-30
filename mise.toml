@@ -1,5 +1,5 @@
 [tools]
-node = "22"
+node = "24.22.3"
 yarn = "4.19.0"
 
 [tasks.build]

@@ -7,12 +7,19 @@
     {
       "matchManagers": ["mise"],
       "matchDepNames": ["node"],
+      "matchUpdateTypes": ["major"],
       "enabled": false
     },
     {
       "matchManagers": ["npm"],
       "matchDepTypes": ["engines"],
       "matchDepNames": ["node"],
+      "enabled": false
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["@types/node"],
+      "matchUpdateTypes": ["major"],
       "enabled": false
     },
     {
