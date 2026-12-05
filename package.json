@@ -49,7 +49,7 @@
     "prepack": "yarn clean && yarn build"
   },
   "dependencies": {
-    "koffi": "^3.3.8"
+    "koffi": "^3.4.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
@@ -57,7 +57,7 @@
     "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
   "engines": {
